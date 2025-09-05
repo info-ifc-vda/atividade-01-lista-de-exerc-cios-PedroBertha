@@ -4,7 +4,6 @@ public class at4 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        // Entrada
         System.out.print("Digite o código do produto (1 a 40): ");
         int codigo = scanner.nextInt();
 
@@ -13,7 +12,6 @@ public class at4 {
 
         double precoUnitario = 0;
 
-        // Tabela I
         if (codigo >= 1 && codigo <= 10) {
             precoUnitario = 10.0;
         } else if (codigo >= 11 && codigo <= 20) {
@@ -28,11 +26,9 @@ public class at4 {
             return;
         }
 
-        // Cálculos
         double total = precoUnitario * quantidade;
         double desconto = 0;
 
-        // Tabela II
         if (total <= 250) {
             desconto = total * 0.05;
         } else if (total <= 500) {
@@ -43,7 +39,6 @@ public class at4 {
 
         double totalFinal = total - desconto;
 
-        // Saída
         System.out.printf("Preço unitário: R$ %.2f%n", precoUnitario);
         System.out.printf("Preço total da nota: R$ %.2f%n", total);
         System.out.printf("Desconto: R$ %.2f%n", desconto);
